@@ -70,6 +70,18 @@
 
 ## التثبيت
 
+### Homebrew
+
+<div dir="ltr">
+
+```sh
+brew install --cask isltanx/tap/naffith
+```
+
+</div>
+
+### التثبيت اليدوي
+
 1. نزّل ملف <span dir="ltr">`.dmg`</span> من [صفحة الإصدارات](https://github.com/iSltanX/naffith/releases/latest).
 2. افتحه واسحب **نفّذ** إلى مجلد **التطبيقات**.
 3. شغّله، وتظهر شاشة ترحيب قصيرة تعرّفك بالأقسام وبلوحة «سَطْر».
