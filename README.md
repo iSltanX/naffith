@@ -251,7 +251,7 @@ cargo run --manifest-path src-tauri/Cargo.toml --example dump_catalogue > previe
 
 الموقع: [bysltan.com](https://www.bysltan.com)
 
-للتواصل: [S@BySltan.com](mailto:S@BySltan.com)
+للتواصل: [iSultanBy@gmail.com](mailto:iSultanBy@gmail.com)
 
 من الصانع نفسه<br>
 تطبيقات macOS: [بدّل](https://github.com/iSltanX/Baddel) · [رفّ](https://github.com/iSltanX/Raff) · [Luma](https://github.com/iSltanX/Luma)<br>
